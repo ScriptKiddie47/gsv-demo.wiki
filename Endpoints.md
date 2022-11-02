@@ -32,7 +32,7 @@
 ]
 ```
 
-2 : getTablesMetaData - Fetches all table metadata
+#### 2 : getTablesMetaData - Fetches all table metadata
 
 `GET : http://localhost:8080/getTablesMetaData`
 
