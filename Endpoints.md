@@ -1,4 +1,4 @@
-#### showMeData/{TableName} - Fetches Table data , post 'showMeData' can be closely treated as a SQL query  [ SQL Injections are free 🤣  ]
+#### 1 : showMeData/{TableName} - Fetches Table data , post 'showMeData' can be closely treated as a SQL query  [ SQL Injections are free 🤣  ]
 `GET : http://localhost:8080/showMeData/SampleDataSet1_TBL`
 ```
 [
@@ -28,6 +28,25 @@
         "Rep": "SORVINO",
         "Units": "56",
         "OrderDate": "44270"
+    }
+]
+```
+
+2 : getTablesMetaData - Fetches all table metadata
+
+`GET : http://localhost:8080/getTablesMetaData`
+
+```
+[
+    {
+        "0": "SampleDataSet1_TBL",
+        "1": "OrderDate",
+        "2": "Region",
+        "3": "Rep",
+        "4": "Item",
+        "5": "Units",
+        "6": "UnitCost",
+        "7": "Total"
     }
 ]
 ```
