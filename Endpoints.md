@@ -1,5 +1,5 @@
 #### showMeData/{TableName} - Fetches Table data , post 'showMeData' can be closely treated as a SQL query  [ SQL Injections are free 🤣  ]
-`http://localhost:8080/showMeData/SampleDataSet1_TBL`
+`GET : http://localhost:8080/showMeData/SampleDataSet1_TBL`
 ```
 [
     {
